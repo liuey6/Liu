@@ -30,6 +30,7 @@ void setServoAngle(float angle); // 函数声明
 
 int main(void)
 {
+  int i;
   HAL_Init();
   SystemClock_Config();
 
